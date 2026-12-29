@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jaya Prakash S | Portfolio</title>
+<meta name="claude:search" content="A one-page personal portfolio website for Jaya Prakash S, a college student learning AI. Visitors read an introduction, see skills and projects, and get in touch by email or Instagram. It has a blue header with retro colour stripes and works as a student portfolio or online resume.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f5fc;--ink:#171a45;--muted:#4a4f78;--card:#fff;--link:#2a36b8;--line:#d9ddf2;--hero:#2a36b8;--on-hero:#fff;--sun:#ffc43d;--on-sun:#171a45;--coral:#ff6b57;--teal:#16b3a3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1130;--ink:#eef0ff;--muted:#b8bde6;--card:#1a1d46;--link:#aab4ff;--line:#30346b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1130;--ink:#eef0ff;--muted:#b8bde6;--card:#1a1d46;--link:#aab4ff;--line:#30346b}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:inherit;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font:1.05rem/1.6 'Bricolage Grotesque',system-ui,sans-serif}
+.wrap{max-width:42rem;margin:0 auto;padding:0 1.25rem}
+header{background:var(--hero);color:var(--on-hero);padding:4rem 0 3rem}
+h1{font-size:clamp(3.2rem,16vw,7rem);line-height:.95;font-weight:800;letter-spacing:-.02em}
+header p{margin:1.25rem 0 1.75rem;font-size:1.2rem;max-width:30rem}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{padding:.7rem 1.4rem;border:2px solid var(--sun);border-radius:999px;font-weight:600;text-decoration:none;background:var(--sun);color:var(--on-sun)}
+.btn.alt{background:transparent;color:var(--on-hero);border-color:var(--on-hero)}
+.stripes i{display:block;height:.7rem;background:var(--sun)}
+.stripes i:nth-child(2){background:var(--coral)}
+.stripes i:nth-child(3){background:var(--teal)}
+section{padding:2rem 0;border-bottom:1px solid var(--line)}
+section:last-child{border:0}
+h2{font-size:1.6rem;margin-bottom:.75rem}
+ul{display:flex;flex-wrap:wrap;gap:.6rem;list-style:none}
+li{background:var(--card);border:1px solid var(--line);border-radius:.5rem;padding:.5rem .9rem;font-weight:600}
+.empty{border:2px dashed var(--line);border-radius:.75rem;padding:1.25rem;color:var(--muted)}
+.contact{display:block;background:var(--card);border-radius:.75rem;padding:.9rem 1rem;margin-top:.75rem;color:var(--link);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.contact span{display:block;color:var(--muted);font-weight:400;font-size:.95rem}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Jaya Prakash S</h1>
+    <p>I’m a 2nd-year college student learning AI and new skills.</p>
+    <div class="btns">
+      <a class="btn" href="mailto:jayaprakash0672@gmail.com">Email me</a>
+      <a class="btn alt" href="https://instagram.com/retroo_vfxx" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </div>
+</header>
+<div class="stripes" aria-hidden="true"><i></i><i></i><i></i></div>
+<main class="wrap">
+  <section>
+    <h2>About me</h2>
+    <p>I’m a fresher, currently in my second year of college. I haven’t done any professional work yet, but I’m learning a lot of new things and building my skills step by step.</p>
+  </section>
+  <section>
+    <h2>Skills</h2>
+    <ul>
+      <li>Artificial intelligence (AI)</li>
+      <li>Always learning</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Projects</h2>
+    <p class="empty">I’m just getting started. Projects I build will be added here.</p>
+  </section>
+  <section>
+    <h2>Get in touch</h2>
+    <a class="contact" href="mailto:jayaprakash0672@gmail.com"><span>Email</span>jayaprakash0672@gmail.com</a>
+    <a class="contact" href="https://instagram.com/retroo_vfxx" target="_blank" rel="noopener"><span>Instagram</span>retroo_vfxx</a>
+  </section>
+</main>
+</body>
+</html>
